@@ -23,16 +23,19 @@ This project is a cursor-related application developed by Ricko-Li.
 [Add usage instructions]
 
 ## Features
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
+- Terminal encoding diagnostic and fix tools
+- Troubleshooting guides for common terminal issues
+- Support for multiple Linux distributions (Ubuntu, CentOS, Arch, etc.)
 
 ## Project Structure
 ```
 .
-├── README.md
 ├── PROJECT.md
-└── [Other directories/files]
+├── docs/
+│   └── troubleshooting/
+│       └── termius-mac-encoding.md   # Mac Termius 乱码解决方案
+└── scripts/
+    └── fix-termius-encoding.sh       # 终端编码诊断与修复脚本
 ```
 
 ## Contributing
